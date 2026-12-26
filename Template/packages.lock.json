@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Godot.SourceGenerators": {
+        "type": "Direct",
+        "requested": "[4.8.0, )",
+        "resolved": "4.8.0",
+        "contentHash": "V9f9sC/2L4j0H9YmW+AcGGPGVwgqO7J2qKbo8oP2frsh42B9oxjHzrev7kctplHBy/rOSZs3GZ8oEYCcwlTUUg=="
+      },
+      "GodotSharp": {
+        "type": "Direct",
+        "requested": "[4.8.0, )",
+        "resolved": "4.8.0",
+        "contentHash": "y2GHrpr/2sregUKeurPap+17b0Y5vK0eTdDpwZbI6QTCkbGsYuhDW8RoFbNlV6kacX0et1VzujssLcRXTjOI9g=="
+      },
+      "GodotSharpEditor": {
+        "type": "Direct",
+        "requested": "[4.8.0, )",
+        "resolved": "4.8.0",
+        "contentHash": "Sc4qBPDTzum8xLQ66pf2fJInjIxqUL5IfjAqLkYY8mWXNLvqlYqjjzHhqncOAH2CKiTbX9VuLtkNv7g+DA0UAg==",
+        "dependencies": {
+          "GodotSharp": "4.8.0"
+        }
+      }
+    }
+  }
+}

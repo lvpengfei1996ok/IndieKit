@@ -1,0 +1,17 @@
+.DS_Store
+.work/
+Builds/
+__pycache__/
+**/__pycache__/
+*.app/
+*.log
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.zip
+*.dmg
+*.pkg
+.indie-tools/

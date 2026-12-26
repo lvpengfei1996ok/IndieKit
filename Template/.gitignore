@@ -1,0 +1,11 @@
+.DS_Store
+.godot/
+.work/
+**/bin/
+**/obj/
+**/__pycache__/
+*.user
+*.log
+Builds/*
+!Builds/.gdignore
+.env
