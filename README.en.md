@@ -6,11 +6,37 @@
 
 [简体中文](README.md)　·　English　·　[Quick start](#quick-start)　·　[Architecture](#architecture)　·　[MIT](LICENSE)
 
-![Tide Garden gameplay. A gardener meets a feathered mail carrier in the vegetable patch on Windbud Island.](docs/media/garden.webp)
-
-**Tide Garden gameplay**　 [▶ 33 seconds with sound · MP4](https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/tide-garden.mp4)　·　[Footage credits](docs/media/README.md)
+**Tide Garden · V0.65**　Click a preview for the gameplay video with sound · [Footage credits](docs/media/README.md)
 
 </div>
+
+<table>
+<tr>
+<td width="50%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/farm.mp4"><img src="docs/media/farm.webp" width="100%" alt="A gardener in a straw hat waters a vegetable plot"></a></td>
+<td width="50%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/dinosaur.mp4"><img src="docs/media/dinosaur.webp" width="100%" alt="A rider banks above the palms on a winged dinosaur"></a></td>
+</tr>
+<tr>
+<td valign="top"><strong>Farm</strong>　<a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/farm.mp4">▶ 7.8 s · MP4</a><br>Water the plot, pick a tomato and lift a pumpkin. Watch the leaves spring back as the water lands.</td>
+<td valign="top"><strong>Dinosaur companions</strong>　<a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/dinosaur.mp4">▶ 16.8 s · MP4</a><br>Feed a wild dinosaur, watch a hatchling emerge back home and fly a grown companion through a ring.</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/aquarium.mp4"><img src="docs/media/aquarium.webp" width="100%" alt="Fish and a jellyfish approach the diver at feeding time"></a></td>
+<td width="50%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/patisserie.mp4"><img src="docs/media/patisserie.webp" width="100%" alt="Two guests share cake and drinks under a striped parasol"></a></td>
+</tr>
+<tr>
+<td valign="top"><strong>Aquarium</strong>　<a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/aquarium.mp4">▶ 10.5 s · MP4</a><br>Look up through the tunnel as a whale shark passes. Dive into the exhibit and hold out food for the school.</td>
+<td valign="top"><strong>Patisserie</strong>　<a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/patisserie.mp4">▶ 12.1 s · MP4</a><br>From the striped awning to a table on the terrace, watch two guests take their seats, share a cake and raise their cups.</td>
+</tr>
+</table>
+
+## Xiyin’s voice · Qwen3-TTS
+
+<table>
+<tr>
+<td width="44%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/xiyin.mp4"><img src="docs/media/xiyin.webp" width="100%" alt="Xiyin, the gatekeeper, thanks the player for a pearl"></a></td>
+<td><strong>“What a beautiful pearl! I’ll treasure it. Thank you!”</strong><br><br>Watch Xiyin close her mouth just before she says thank you. Her voice was cast locally with Qwen3-TTS VoiceDesign and recorded with the Base model. The game plays the finished line and interpolates jaw movement from samples taken every 25 ms.<br><br><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/xiyin.mp4">▶ Listen in Mandarin · 5.9 s</a>　·　<a href="docs/field-notes/craft.en.md">Recording and lip sync</a></td>
+</tr>
+</table>
 
 IndieKit collects development practices from *Tide Garden* (《潮汐小院》) in a runnable project. Start with a small space where a player can walk, gather items and turn in a quest. Bring in your own models, animation and sound as the game takes shape. The kit includes a project generator, save handling, regression tests and a local build pipeline.
 
@@ -24,7 +50,10 @@ IndieKit collects development practices from *Tide Garden* (《潮汐小院》) 
 
 These notes cover V0.39 through V0.64.1. After setup, run `bash examples/check.sh` from the repository root to exercise [game rules](examples/gameplay/Rules.cs), [voice positioning](examples/gameplay/VoiceMix.cs) and the [dialogue checker](examples/voice/voice.py). These standalone examples stay outside generated projects.
 
-## From the garden to the sea
+<details>
+<summary>Earlier footage · Arrival, harbor and whale ride · V0.26–V0.38</summary>
+
+![Tide Garden gameplay. A gardener meets a feathered mail carrier in the vegetable patch on Windbud Island.](docs/media/garden.webp)
 
 <table>
 <tr>
@@ -45,6 +74,8 @@ These notes cover V0.39 through V0.64.1. After setup, run `bash examples/check.s
 | 00:10 | The rider mounts the whale as the camera swings from a gilded dome toward glowing rings. |
 | 00:15 | The sounds of the waterfront give way to vendors calling across the market. |
 | 00:25 | A whistle gives way to the rhythm of the wheels. Steam trails behind the train around a bend. |
+
+</details>
 
 > **What ships with IndieKit**　The footage comes from *Tide Garden*, a separate game. The repository includes the framework and a minimal interaction scene. The full game, character models, maps and audio source files stay with the creator. Your first launch opens the kit’s test scene.
 

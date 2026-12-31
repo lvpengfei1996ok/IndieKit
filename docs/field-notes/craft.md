@@ -2,7 +2,7 @@
 
 [IndieKit](../../README.md) · [English](craft.en.md) · [玩法与状态](gameplay.md) · [开发机与性能](hardware.md)
 
-先看 [33 秒原声实机片段](https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/tide-garden.mp4) 的前十秒。观察两位角色开口、收声和做手势的时间。短片来自 V0.38，下文讲的是后来 V0.41 的配音生产和截至 V0.64.1 的美术实践。公开示例没有带出角色试音或私有模型。
+先看 V0.65 开发版里的[汐音收下海珠](https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/xiyin.mp4)。戴上耳机，听“谢谢你”前的停顿，同时看她的嘴型怎样闭合。这个镜头在游戏内取景，播放角色包里的中文成品和对应的嘴型数据。下文记录 V0.41 的配音制作流程和截至 V0.64.1 的美术实践。示例不含试音母带、模型权重或游戏语音包。
 
 ## 美术与建模
 

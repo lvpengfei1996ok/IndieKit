@@ -6,11 +6,37 @@
 
 简体中文　·　[English](README.en.md)　·　[快速上手](#快速上手)　·　[技术架构](#技术架构)　·　[MIT](LICENSE)
 
-![《潮汐小院》实机动图，风芽岛的清晨，芽芽和送信的伙伴在菜园相遇](docs/media/garden.webp)
-
-**《潮汐小院》实机影像**　 [▶ 33 秒原声视频 · MP4](https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/tide-garden.mp4)　·　[影像说明](docs/media/README.md)
+**《潮汐小院》V0.65**　点击动图观看原声实机视频 · [影像说明](docs/media/README.md)
 
 </div>
+
+<table>
+<tr>
+<td width="50%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/farm.mp4"><img src="docs/media/farm.webp" width="100%" alt="戴草帽的主角在菜畦里浇水"></a></td>
+<td width="50%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/dinosaur.mp4"><img src="docs/media/dinosaur.webp" width="100%" alt="骑着翼龙飞越雾羽岛的棕榈林"></a></td>
+</tr>
+<tr>
+<td valign="top"><strong>农场</strong>　<a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/farm.mp4">▶ 7.8 秒 · MP4</a><br>浇水、摘番茄，再抱起南瓜。留意水滴落地时叶片的回弹。</td>
+<td valign="top"><strong>恐龙伙伴</strong>　<a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/dinosaur.mp4">▶ 16.8 秒 · MP4</a><br>在雾羽岛喂食，回巢看幼龙破壳，再骑着长大的伙伴穿过空中圆环。</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/aquarium.mp4"><img src="docs/media/aquarium.webp" width="100%" alt="潜水员伸手投喂，水母和鱼群游近"></a></td>
+<td width="50%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/patisserie.mp4"><img src="docs/media/patisserie.webp" width="100%" alt="两位客人在红白遮阳伞下享用蛋糕和饮料"></a></td>
+</tr>
+<tr>
+<td valign="top"><strong>水族馆</strong>　<a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/aquarium.mp4">▶ 10.5 秒 · MP4</a><br>穿过玻璃隧道，抬头看鲸鲨。换上潜水服，伸手喂食，看鱼群靠过来。</td>
+<td valign="top"><strong>甜品店</strong>　<a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/patisserie.mp4">▶ 12.1 秒 · MP4</a><br>沿着红白雨篷往上看。两位客人在露台入座，等蛋糕上桌后一起举杯。</td>
+</tr>
+</table>
+
+## 听汐音说话 · 千问 Qwen3-TTS
+
+<table>
+<tr>
+<td width="44%"><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/xiyin.mp4"><img src="docs/media/xiyin.webp" width="100%" alt="鲛歌城的守门人汐音收下海珠，向玩家道谢"></a></td>
+<td><strong>“这颗海珠真漂亮，我会把它珍藏起来。谢谢你！”</strong><br><br>留意汐音说“谢谢你”前的停顿和收嘴。这个角色用千问 Qwen3-TTS VoiceDesign 在本地试音，再用 Base 模型录制。游戏播放预录台词，按每 25 毫秒采样一次的开合数据驱动嘴型。<br><br><a href="https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/xiyin.mp4">▶ 听汐音道谢 · 5.9 秒中文原声</a>　·　<a href="docs/field-notes/craft.md">配音制作与嘴型同步</a></td>
+</tr>
+</table>
 
 IndieKit 把《潮汐小院》开发中反复用到的做法整理成一套可运行的工程。你可以先搭出一小片可探索的世界，让角色走动、拾取、交付，再逐步换上自己的模型、动作和声音。项目生成器、存档、回归测试和本地打包脚本都随源码提供。
 
@@ -24,7 +50,10 @@ IndieKit 把《潮汐小院》开发中反复用到的做法整理成一套可�
 
 手册记录了 V0.39 至 V0.64.1 的实践。完成下方环境安装后，在仓库根目录执行 `bash examples/check.sh`，可验证[玩法规则](examples/gameplay/Rules.cs)、[人声定位](examples/gameplay/VoiceMix.cs)与[台词检查工具](examples/voice/voice.py)。这些示例独立运行，生成新项目时不会自动加入。
 
-## 从风芽岛到鲛歌城
+<details>
+<summary>往期影像 · 初遇风芽岛、老码头和鲸骑 · V0.26–V0.38</summary>
+
+![《潮汐小院》实机动图，风芽岛的清晨，芽芽和送信的伙伴在菜园相遇](docs/media/garden.webp)
 
 <table>
 <tr>
@@ -45,6 +74,8 @@ IndieKit 把《潮汐小院》开发中反复用到的做法整理成一套可�
 | 00:10 | 骑上星澜，镜头从金色穹顶转向水下光环。 |
 | 00:15 | 从码头走进午市，水边的声音渐渐换成摊主的叫卖。 |
 | 00:25 | 汽笛响起，车轮声接上节拍，蒸汽沿着弯道散开。 |
+
+</details>
 
 > **展示范围**　以上画面和声音来自独立游戏《潮汐小院》。仓库提供通用框架和最小交互场景，游戏本体、角色模型、地图及音频源文件由作者保留。首次运行会打开框架的测试场景。
 

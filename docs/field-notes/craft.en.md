@@ -2,7 +2,7 @@
 
 [IndieKit](../../README.en.md) · [简体中文](craft.md) · [Gameplay](gameplay.en.md) · [Hardware](hardware.en.md)
 
-Watch the first ten seconds of the [33-second gameplay reel with sound](https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/tide-garden.mp4). Notice when each character starts speaking, closes their mouth and gestures. The reel is from V0.38. These notes describe the later V0.41 recording workflow and art practices through V0.64.1. The examples contain no audition recordings or private models.
+Watch [Xiyin thank the player for a pearl](https://raw.githubusercontent.com/lvpengfei1996ok/IndieKit/main/docs/media/xiyin.mp4) in the V0.65 development build. Listen for the short pause before “谢谢你” and watch the jaw return to rest. The shot uses the in-game camera, the shipped Mandarin line and its mouth data. The recording workflow dates to V0.41 and the art notes cover work through V0.64.1. The examples omit audition files, model weights and game voice banks.
 
 ## Art and modeling
 
