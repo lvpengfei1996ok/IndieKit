@@ -1,0 +1,22 @@
+[
+  {
+    "role": "keeper",
+    "line": "harbor.rain",
+    "subtitle": "雨小了，去看看新开的花吧。",
+    "reading": "雨小了。去看看，新开的花吧。",
+    "take": 2,
+    "file": "keeper/rain-02.wav",
+    "mode": "spatial",
+    "reviewed": false
+  },
+  {
+    "role": "post",
+    "line": "letter.first",
+    "subtitle": "明天见，老地方。",
+    "reading": "明天见。老地方。",
+    "take": 1,
+    "file": "post/letter-01.wav",
+    "mode": "center",
+    "reviewed": false
+  }
+]

@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+**/*.wav
+**/*.mp3
+**/*.ogg
+**/private/
+**/output/

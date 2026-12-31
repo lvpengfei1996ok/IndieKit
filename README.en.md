@@ -14,6 +14,16 @@
 
 IndieKit collects development practices from *Tide Garden* (《潮汐小院》) in a runnable project. Start with a small space where a player can walk, gather items and turn in a quest. Bring in your own models, animation and sound as the game takes shape. The kit includes a project generator, save handling, regression tests and a local build pipeline.
 
+## Tide Garden field notes
+
+| Start with a question | Implementation and checks |
+| --- | --- |
+| [Who gets the last tart?](docs/field-notes/gameplay.en.md) | Breeding, beehives, fishing, aquariums, dinosaur companions, two dining rooms and four branches. Trace reservations, payouts and save migration |
+| [How does a character speak in motion?](docs/field-notes/craft.en.md) | Mesh refinement, seven materials, gesture priority, Mandarin auditions and retakes, spatial voices and jaw motion |
+| [Why can 60 FPS feel uneven?](docs/field-notes/hardware.en.md) | Development hardware, toolchains, seven farm runs, audio preloading, occlusion and a profiling worksheet |
+
+These notes cover V0.39 through V0.64.1. After setup, run `bash examples/check.sh` from the repository root to exercise [game rules](examples/gameplay/Rules.cs), [voice positioning](examples/gameplay/VoiceMix.cs) and the [dialogue checker](examples/voice/voice.py). These standalone examples stay outside generated projects.
+
 ## From the garden to the sea
 
 <table>
